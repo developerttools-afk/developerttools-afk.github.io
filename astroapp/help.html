@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hilfe — AstroNights</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <strong><a href="index.html">AstroNights</a></strong>
+    <nav>
+      <a href="index.html">Start</a>
+      <a href="help.html" aria-current="page">Hilfe</a>
+      <a href="support.html">Support</a>
+      <a href="privacy.html">Datenschutz</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Hilfe</h1>
+    <p>Die App-Oberfläche ist auf Englisch. Diese Seite erklärt die gleichen Schritte auf Deutsch.</p>
+
+    <h2>Start</h2>
+    <ol>
+      <li>Standort: Preset (z. B. Backyard, Bavaria), gespeicherter Ort oder <strong>Current GPS</strong>.</li>
+      <li>Setup über das Teleskop-Menü oder Zahnrad → Optics (Brennweite, Sensor, FOV).</li>
+      <li>Listen: Zahnrad → <strong>Lists</strong> für Import, Export und den Größenfilter-Slider.</li>
+      <li>Header zeigt nautische Nacht, Mondphase, Seeing und Wetter der kommenden Nacht.</li>
+    </ol>
+
+    <h2>Listen</h2>
+    <ul>
+      <li><strong>DSOs / Planets / Comets / Favs</strong> im Header wechseln die Liste.</li>
+      <li>Mitgelieferter Katalog: <strong>Messier 1–110</strong> (OpenNGC) plus die einzigartigen Objekte aus dem <strong>Compendium Top 200</strong> (Gary Imm, mit Erlaubnis; 31 schon bei Messier).</li>
+      <li>Volles Compendium (~3.000): Zahnrad → Lists → <strong>Import full Compendium</strong>. Credit: <a href="https://www.garyimm.com/compendium">garyimm.com/compendium</a>.</li>
+      <li>Typfilter: <strong>Nebulae / Galaxies / Clusters / Other</strong>.</li>
+      <li>Filter <strong>Größe</strong>: Schwelle unter Zahnrad → Lists (Standard 25 % des Kamerafelds). Der Chip auf der DSO-Liste schaltet den Filter ein/aus.</li>
+      <li><strong>+</strong> legt ein eigenes DSO an. Import und Export unter Zahnrad → <strong>Lists</strong>: UpTonight-YAML (<code>name</code>, <code>ra</code>, <code>dec</code>, <code>type</code>, <code>size</code>) oder SkySafari-<code>.skylist</code>. YAML selbst laden, Vorlage z. B. <a href="https://github.com/mawinkler/uptonight/blob/main/targets/Messier.yaml">Messier.yaml</a>. SkySafari-Listen enthalten meist keine Koordinaten — die App füllt sie aus dem mitgelieferten Katalog oder per SIMBAD. Sterne und Sternbilder werden übersprungen.</li>
+      <li><strong>KI-Hilfe:</strong> Diesen Satz mit dem Datensatz an eine KI geben: <q>Convert the following dataset into an UpTonight target YAML for AstroNights import: a YAML list of deep-sky objects only (no stars, planets, or constellations), each with name (catalog id such as M 42 or NGC 7000), ra (HMS like 05 35 24), dec (signed DMS like -05 27 00), type, size (arcminutes), optional description (common name), mag (-9999 if unknown), and constellation.</q></li>
+      <li><strong>Look up in SIMBAD</strong> füllt RA, Dec, Typ, Größe und Helligkeit aus dem öffentlichen Katalog (CDS, Straßburg). Aufklappen → Edit.</li>
+      <li>Aufgeklappte Zeile: <strong>Ha / OIII / SII</strong> (Punkte = relative Stärke). HII: Ha stark; planetarische Nebel und SNR oft starkes OIII. Bekannte Ziele: Filter-Set von <a href="https://www.galactic-hunter.com/post/filter-expectations">Galactic Hunter</a> (HSO vs HO). <a href="https://hashpn.space/">HASH</a> bei planetarischen Nebeln. AstroBin bleibt der Praxis-Check.</li>
+      <li>Namen antippen klappt Wikipedia-Text und Bildquellen auf. Auf ein Bild tippen setzt das Listen-Thumbnail.</li>
+      <li><strong>Add your photo</strong> nimmt ein Bild aus der Mediathek (bleibt auf dem Gerät).</li>
+    </ul>
+
+    <h2>Seeing-Widget</h2>
+    <p>Auf dem Home-Bildschirm: Widget-Galerie → <strong>AstroNights → Seeing</strong> (klein oder mittel). Nach dem ersten Wetter-Laden in der App erscheint der Score. Tippen öffnet den Seeing-Tab.</p>
+
+    <h2>Fotos</h2>
+    <p>Reihenfolge: dein Foto → Flickr (CC BY / BY-SA / CC0 / PD, optionaler Key) → Wikimedia Commons → ESO → ESA/Hubble → DSS-Ausschnitt über Koordinaten. AstroBin ist nur ein Such-Link.</p>
+
+    <h2>Wetter</h2>
+    <p>Standard: 7Timer (Wolken, Seeing, Transparenz), ohne Key. Optional OpenWeatherMap oder meteoblue mit eigenem Key unter Settings.</p>
+
+    <h2>Favoriten &amp; NINA</h2>
+    <p>Stern markiert Favoriten. <strong>NINA</strong> an einer DSO-Zeile teilt eine Advanced-Sequencer-JSON für <strong>dieses eine Objekt</strong>.</p>
+    <p>Es gibt keine gemessene Prozent-Tabelle Ha/OIII/SII. Die DSO-Liste zeigt relative Stärke plus Galactic-Hunter-Filtersets (HSO vs HO). Vier Presets unter Zahnrad → NINA speichern L / RGB / HOS Sub-Längen. Vorbelegt: Bortle 7 L 10s / RGB 30s / HOS 480s, Bortle 5 LRGB 20s / HOS 210s. Schalter Narrowband: an = Kanäle aus dem Objekt-Hinweis, aus = nur LRGB. Schalter Galaxies without S/O: an = Galaxien/Haufen nur LRGB. Save übernimmt Zeiten und Schalter. Standard: Export füllt nur Name, Koordinaten, Rotation, Start/Stop. Optional Zeiten in die JSON schreiben; ungenutzte Filter 0 Loops. YAML-Listenexport nur unter Zahnrad → Lists.</p>
+    <p>Nachtplan (Favoriten oder Seeing-Chip): ZIP. Eigenes Sequenz-JSON unter Zahnrad → NINA. Zeiten in der Zeitzone des Beobachtungsorts. Kamerawinkel aus dem FOV-Simulator → Rotation.</p>
+
+    <h2>English</h2>
+    <p>Tap header chips for Sky, Seeing, Weather, and object lists. Gear → Lists imports/exports YAML and sets the FOV size filter. Gear → NINA stores your sequence JSON, four imaging presets (L / RGB / HOS times), narrowband vs LRGB-only, and galaxies without S/O. Save to keep edits. Open a catalog name for Wikipedia and photo choices. Equipment in Settings drives framing. Optional Flickr key; AstroBin is browser search only. Add the Seeing home-screen widget (small/medium/large) after weather has loaded — it shows tonight’s score, the next nights in color, and a seeing graph. NINA on a DSO row is one object; a night-plan ZIP is Favorites or a Seeing night.</p>
+  </main>
+  <footer>© 2026 tav · <a href="support.html">Support</a></footer>
+</body>
+</html>
