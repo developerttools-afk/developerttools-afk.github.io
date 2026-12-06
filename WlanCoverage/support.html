@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support | WLAN-Abdeckung</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; max-width: 800px; margin: 40px auto; padding: 0 20px; color: #333; }
+    h1 { color: #3d4a12; border-bottom: 2px solid #c6d96a; padding-bottom: 10px; }
+    h2 { color: #444; margin-top: 32px; }
+    h3 { color: #555; margin-top: 22px; }
+    a { color: #0b6bcb; }
+    .switch { text-align: right; margin-bottom: 16px; }
+    .note { background: #fff8d6; padding: 14px 16px; border-left: 4px solid #c6a000; margin: 18px 0; }
+    .box { background: #f4f7e8; padding: 16px 18px; border-radius: 8px; margin: 18px 0; }
+    footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 0.9em; color: #666; }
+    ul, ol { padding-left: 1.2em; }
+    li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <p class="switch"><a href="#de">Deutsch</a> | <a href="#en">English</a></p>
+
+  <div id="de">
+    <h1>Support</h1>
+    <p><strong>WLAN-Abdeckung</strong> · Version 0.1 · Stand: 6. Dezember 2026</p>
+    <div class="note">Dies ist ein privates Hobbyprojekt. Antworten kommen nach Möglichkeit, ohne Frist und ohne Anspruch auf eine Lösung.</div>
+    <div class="box">
+      <p><strong>E-Mail:</strong> <a href="mailto:developerttools@gmail.com">developerttools@gmail.com</a></p>
+      <p><strong>Datenschutz:</strong> <a href="privacy.html">privacy.html</a><br>
+      <strong>Impressum:</strong> <a href="impressum.html">impressum.html</a></p>
+    </div>
+
+    <h2>Was die App kann</h2>
+    <p>Sie zeigt das WLAN, mit dem das iPhone gerade verbunden ist, und schätzt die Qualität aus der Antwortzeit des Routers. Mit einem Lageplan entsteht daraus eine Heatmap: nach jedem Schritt tippst du die Stelle an, an der du stehst.</p>
+
+    <h2>Fragen</h2>
+    <h3>Warum sehe ich keine Nachbarnetze?</h3>
+    <p>iOS erlaubt einer App aus dem App Store nicht, Netze in der Nähe zu durchsuchen. Gemessen wird nur das Netz, in dem du angemeldet bist. Für ein anderes Netz verbindest du dich damit und misst erneut.</p>
+
+    <h3>Warum fehlen dBm, Kanal und 2,4 oder 5 GHz?</h3>
+    <p>Diese Werte gibt iOS nicht heraus. Die App setzt sie nicht ein. Die Farbe der Heatmap kommt aus Antwortzeit und Schwankung zum Router, nicht aus der Sendeleistung.</p>
+
+    <h3>Warum will die App den Standort?</h3>
+    <p>Den WLAN-Namen gibt iOS nur frei, wenn der genaue Standort erlaubt ist. Die Koordinaten werden nicht gespeichert und nicht für den Weg auf dem Plan benutzt. Die Punkte setzt du mit dem Finger.</p>
+
+    <h3>Warum das lokale Netzwerk?</h3>
+    <p>Die App spricht den Router im WLAN kurz an und misst, wie schnell er antwortet. Dabei verlassen keine Messwerte das heimische Netz.</p>
+
+    <h3>Wozu die Kamera?</h3>
+    <p>Nur für das optionale Lineal, wenn du beim Zeichnen eine Kantenlänge messen willst. Zwei Antippen auf der Fläche, die Länge wird übernommen. Das Bild wird nicht gespeichert. Ohne Lineal brauchst du die Kamera nicht.</p>
+
+    <h3>Wie entsteht der Lageplan?</h3>
+    <ul>
+      <li>Ein Foto oder Bild laden und mit zwei Punkten bekannten Abstands skalieren, oder</li>
+      <li>den Grundriss als Linienzug zeichnen und die Kantenlängen in Metern eintragen.</li>
+    </ul>
+    <p>Beim Messen: einen Schritt gehen, dann auf die Stelle tippen. Jeder Tipp speichert den Empfang an diesem Punkt.</p>
+
+    <h3>Der Name des Netzes bleibt leer</h3>
+    <p>In den iPhone-Einstellungen unter WLAN-Abdeckung den Standort auf „Beim Verwenden“ stellen und „Genauer Standort“ einschalten. Im Simulator und ohne WLAN-Verbindung bleibt der Name leer. Die Beispielwohnung in der App zeigt die Heatmap auch ohne eigene Messung.</p>
+
+    <h3>Wo liegen die Daten?</h3>
+    <p>Auf dem iPhone. Es gibt kein Konto und keine Übertragung an den Entwickler. Löschen der Messungen in der Liste der Lagepläne, oder durch Löschen der App.</p>
+
+    <h2>System</h2>
+    <p>iPhone mit iOS 18 oder neuer. iPad und Mac sind nicht vorgesehen. Hochformat.</p>
+  </div>
+
+  <hr>
+
+  <div id="en">
+    <h1>Support</h1>
+    <p><strong>WLAN-Abdeckung</strong> · Version 0.1 · 6 December 2026</p>
+    <div class="note">This is a private hobby project. Replies are sent when possible, with no deadline and no promise of a fix.</div>
+    <div class="box">
+      <p><strong>Email:</strong> <a href="mailto:developerttools@gmail.com">developerttools@gmail.com</a></p>
+      <p><strong>Privacy:</strong> <a href="privacy.html">privacy.html</a><br>
+      <strong>Legal notice:</strong> <a href="impressum.html">impressum.html</a></p>
+    </div>
+
+    <h2>What the app does</h2>
+    <p>It shows the Wi-Fi network the iPhone is joined to and estimates quality from the router’s response time. On a floor plan that becomes a heatmap: after each step you tap where you are standing.</p>
+
+    <h2>Questions</h2>
+    <h3>Why are nearby networks missing?</h3>
+    <p>iOS does not let an App Store app scan for networks around you. Only the network you are joined to is measured. Join another network and measure again.</p>
+
+    <h3>Why is there no dBm, channel, or 2.4 / 5 GHz?</h3>
+    <p>iOS does not provide those values. The app does not invent them. Heatmap colors come from the router’s response time and jitter, not from transmit power.</p>
+
+    <h3>Why does the app ask for location?</h3>
+    <p>iOS reveals the Wi-Fi name only when precise location is allowed. Coordinates are not stored and are not used to place points on the plan. You place the points yourself.</p>
+
+    <h3>Why local network access?</h3>
+    <p>The app contacts the router briefly and measures how fast it answers. Measurements do not leave your home network.</p>
+
+    <h3>Why the camera?</h3>
+    <p>Only for the optional ruler while drawing a floor plan. Two taps on a surface fill in that edge length. The image is not saved. You can skip the ruler.</p>
+
+    <h3>How do I make a floor plan?</h3>
+    <ul>
+      <li>Load a photo and scale it with two points of known distance, or</li>
+      <li>draw the outline and type the edge lengths in metres.</li>
+    </ul>
+    <p>While measuring: take a step, then tap that spot. Each tap stores the reading there.</p>
+
+    <h3>The network name stays empty</h3>
+    <p>In iPhone Settings, set Location for WLAN-Abdeckung to “While Using” and turn Precise Location on. The name also stays empty in the simulator and when you are not on Wi-Fi. The sample apartment shows a heatmap without a real walk.</p>
+
+    <h3>Where is the data?</h3>
+    <p>On the iPhone. There is no account and nothing is sent to the developer. Delete surveys in the floor-plan list, or delete the app.</p>
+
+    <h2>Requirements</h2>
+    <p>iPhone with iOS 18 or later. iPad and Mac are not supported. Portrait only.</p>
+  </div>
+
+  <footer>
+    <p>Thorsten Albers · <a href="mailto:developerttools@gmail.com">developerttools@gmail.com</a></p>
+  </footer>
+</body>
+</html>
